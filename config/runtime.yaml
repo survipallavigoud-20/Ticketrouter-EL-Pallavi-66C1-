@@ -1,0 +1,23 @@
+project:
+  name: ticketrouter
+  root: .
+
+github:
+  repository: https://github.com/survipallavigoud-20/Ticketrouter-EL-Pallavi-66C1-
+  branch: main
+
+services:
+  backend:
+    host: 0.0.0.0
+    port: 8000
+    health_endpoint: /health
+
+  frontend:
+    host: 0.0.0.0
+    port: 5173
+
+  mlflow:
+    host: 0.0.0.0
+    port: 5000
+    experiment: ticket-router
+    registered_model: ticketrouter-classifier
