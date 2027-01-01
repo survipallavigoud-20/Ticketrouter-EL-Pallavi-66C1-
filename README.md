@@ -1,17 +1,13 @@
 
-## Live Deployments
+## 🚀 Live Deployment URLs
 
 | Component | URL |
 |---|---|
-| Frontend Web App | [Open Frontend](https://ticketrouter-el-pallavi-66c1-frontend.onrender.com) |
-| Backend API (FastAPI) | [Open Backend](https://ticketrouter-el-pallavi-backend.onrender.com) |
-| API Health Check | [Check API Health](https://ticketrouter-el-pallavi-backend.onrender.com/health) |
-| API Documentation | [Swagger Docs](https://ticketrouter-el-pallavi-backend.onrender.com/docs) |
-| MLflow Tracking UI | [Open MLflow](https://hurled-winter-sternum.ngrok-free.dev) |
-
-> **Note:** The MLflow URL uses a temporary ngrok tunnel through Google Colab. It is accessible only while the Colab runtime and tunnel are active. Render free-tier services may take 30–60 seconds to wake up.
-
-
+| Frontend | https://ticketrouter-el-pallavi-66c1-frontend.onrender.com/ |
+| Backend API | https://ticketrouter-el-pallavi-backend.onrender.com/ |
+| Backend Health Check | https://ticketrouter-el-pallavi-backend.onrender.com/health |
+| API Documentation | https://ticketrouter-el-pallavi-backend.onrender.com/docs |
+| MLflow Dashboard | https://ticketrouter-el-pallavi-mlflow.onrender.com/ |
 
 
 # TicketRouter – Intelligent Support Ticket Routing System
